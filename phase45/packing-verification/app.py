@@ -192,6 +192,8 @@ def scan_label():
 
         # Save to DB
         from inventory import save_inventory
+import utils.transport
+import utils.session
         save_inventory(product_id, product_name, expected_quantity)
 
         return jsonify({
